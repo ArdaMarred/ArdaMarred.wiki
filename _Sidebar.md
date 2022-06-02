@@ -1,2 +1,2 @@
-* [Link Text](https://github.com/ArdaMarred/ArdaMarred/wiki/Theme-and-Setting)Theme and Setting
-* * [Link Text](https://github.com/ArdaMarred/ArdaMarred/wiki/Theme-and-Setting-subpage-1)Theme and Setting subpage 1
+* [Theme and Setting](https://github.com/ArdaMarred/ArdaMarred/wiki/Theme-and-Setting)
+* * [Theme and Setting subpage 1](https://github.com/ArdaMarred/ArdaMarred/wiki/Theme-and-Setting-subpage-1)
